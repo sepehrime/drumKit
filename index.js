@@ -1,18 +1,19 @@
-const drums = ["tom1", "tom2", "tom3", "tom4", "snare", "crash", "kick"];
-const buttons = document.querySelectorAll("button");
+const buttons = [...document.querySelectorAll(".drum")];
+const buttonsByKey = new Map(
+  buttons.map((button) => [button.dataset.key, button]),
+);
 
-buttons.forEach((item, index) => {
-  item.addEventListener("click", (event) => {
-    event.preventDefault();
-    console.log(item.innerHTML);
-    const audio = new Audio(`./sounds/${drums[index]}.mp3`);
-    audio.play();
+buttons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const audio = new Audio(`sounds/${button.dataset.sound}.mp3`);
+    audio.play().catch((error) => {
+      console.error(`Unable to play ${button.dataset.sound} sound:`, error);
+    });
   });
 });
 
 document.addEventListener("keydown", (event) => {
-  const button = [...buttons].find(
-    (item) => item.innerHTML.trim().toLowerCase() === event.key.toLowerCase(),
-  );
-  button?.click();
+  if (event.repeat) return;
+
+  buttonsByKey.get(event.key.toLowerCase())?.click();
 });

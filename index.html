@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8" />
-    <title>Soren's Drum Kit</title>
+    <title>Piper's Drum Kit</title>
     <link rel="stylesheet" href="styles.css" />
     <link
       href="https://fonts.googleapis.com/css?family=Arvo"
@@ -12,19 +12,37 @@
   </head>
 
   <body>
-    <h1 id="title">Soren's Drum Kit 🥁</h1>
-    <img src="images/piperDrummer.gif" />
+    <h1 id="title">Piper's Drum Kit 🥁</h1>
+    <img
+      class="drummer"
+      src="images/piperDrummer.gif"
+      alt="Animated drummer playing a drum kit"
+    />
     <div class="set">
-      <button class="w drum" accesskey="w">w</button>
-      <button class="a drum">a</button>
-      <button class="s drum">s</button>
-      <button class="d drum">d</button>
-      <button class="j drum">j</button>
-      <button class="k drum">k</button>
-      <button class="l drum">l</button>
+      <button type="button" class="w drum" data-key="w" data-sound="tom1">
+        w
+      </button>
+      <button type="button" class="a drum" data-key="a" data-sound="tom2">
+        a
+      </button>
+      <button type="button" class="s drum" data-key="s" data-sound="tom3">
+        s
+      </button>
+      <button type="button" class="d drum" data-key="d" data-sound="tom4">
+        d
+      </button>
+      <button type="button" class="j drum" data-key="j" data-sound="snare">
+        j
+      </button>
+      <button type="button" class="k drum" data-key="k" data-sound="crash">
+        k
+      </button>
+      <button type="button" class="l drum" data-key="l" data-sound="kick">
+        l
+      </button>
     </div>
 
-    <footer>Made with ❤️ for Soren.</footer>
+    <footer>Made with ❤️ for SLS.</footer>
 
     <script src="index.js"></script>
   </body>

@@ -24,6 +24,49 @@ h1 {
   border-radius: 12px;
 }
 
+.rock-button {
+  margin-top: 1.25rem;
+  padding: 0.8rem 1.6rem;
+  border: 2px solid #dbedf3;
+  border-radius: 999px;
+  background: #da0463;
+  box-shadow: 0 6px 16px #0004;
+  color: #fff;
+  cursor: pointer;
+  font: 700 1.1rem "Arvo", cursive;
+  transition:
+    transform 120ms ease,
+    box-shadow 120ms ease,
+    opacity 120ms ease;
+}
+
+.rock-button:hover,
+.rock-button:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 9px 20px #0006;
+}
+
+.rock-button:focus-visible {
+  outline: 3px solid #dbedf3;
+  outline-offset: 3px;
+}
+
+.rock-button:active {
+  transform: scale(0.97);
+}
+
+.rock-button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.rock-status {
+  min-height: 1.5em;
+  margin: 0.75rem 0 0;
+  color: #dbedf3;
+  font-family: sans-serif;
+}
+
 footer {
   margin-top: 1rem;
   color: #dbedf3;

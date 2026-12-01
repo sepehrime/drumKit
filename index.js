@@ -26,7 +26,7 @@ document.addEventListener("keydown", (event) => {
   const matchingButton = buttonsByKey.get(event.key.toLowerCase());
   matchingButton?.click();
 });
-
+// this function adds animation (.pressed class) to the buttons when they are pressed.
 function buttonAnimation(button) {
   if (!button) return;
   button.classList.add("pressed");
